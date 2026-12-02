@@ -1,0 +1,30 @@
+{
+  "home": {
+    "frames": 385,
+    "mean_ms": 31.22,
+    "p95_ms": 50.41,
+    "over_33ms_pct": 35.4,
+    "jank_pct": 50.6
+  },
+  "calendar": {
+    "frames": 415,
+    "mean_ms": 27.65,
+    "p95_ms": 44.17,
+    "over_33ms_pct": 20.5,
+    "jank_pct": 44.3
+  },
+  "notes": {
+    "frames": 371,
+    "mean_ms": 42.2,
+    "p95_ms": 100.32,
+    "over_33ms_pct": 43.0,
+    "jank_pct": 66.3
+  },
+  "us": {
+    "frames": 362,
+    "mean_ms": 29.88,
+    "p95_ms": 49.54,
+    "over_33ms_pct": 31.3,
+    "jank_pct": 47.8
+  }
+}

@@ -1,0 +1,5 @@
+startup_s=2.5 total_from_launch=2.6
+home: settle_s=1.2 screenshot_s=0.71 round_s=2.0
+calendar: settle_s=1.2 screenshot_s=0.66 round_s=1.9
+notes: settle_s=1.2 screenshot_s=0.69 round_s=1.9
+us: settle_s=1.2 screenshot_s=0.39 round_s=1.6

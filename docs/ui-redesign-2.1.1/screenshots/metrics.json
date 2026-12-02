@@ -1,0 +1,231 @@
+{
+  "device": {
+    "dark-calendar.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 115.7,
+      "varLum": 5279,
+      "bands": [
+        136,
+        76,
+        136,
+        155,
+        76
+      ]
+    },
+    "dark-plans.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 105.3,
+      "varLum": 1352,
+      "bands": [
+        84,
+        114,
+        133,
+        123,
+        72
+      ]
+    },
+    "light-calendar.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 130.3,
+      "varLum": 9173,
+      "bands": [
+        124,
+        177,
+        161,
+        47,
+        142
+      ]
+    },
+    "light-home.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 213.6,
+      "varLum": 1170,
+      "bands": [
+        200,
+        227,
+        211,
+        191,
+        240
+      ]
+    }
+  },
+  "rendered": {
+    "calendar-1.3x.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 191.8,
+      "varLum": 7463,
+      "bands": [
+        151,
+        246,
+        243,
+        172,
+        146
+      ]
+    },
+    "calendar-1.5x.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 202.3,
+      "varLum": 6300,
+      "bands": [
+        143,
+        246,
+        244,
+        232,
+        147
+      ]
+    },
+    "calendar-360dp.png": {
+      "size": [
+        945,
+        2400
+      ],
+      "meanLum": 200.0,
+      "varLum": 6621,
+      "bands": [
+        159,
+        247,
+        233,
+        130,
+        231
+      ]
+    },
+    "calendar-dark.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 39.0,
+      "varLum": 510,
+      "bands": [
+        50,
+        28,
+        31,
+        49,
+        37
+      ]
+    },
+    "home-1.3x.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 211.7,
+      "varLum": 1110,
+      "bands": [
+        183,
+        226,
+        210,
+        206,
+        234
+      ]
+    },
+    "home-1.5x.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 209.7,
+      "varLum": 1175,
+      "bands": [
+        181,
+        220,
+        213,
+        195,
+        239
+      ]
+    },
+    "home-360dp.png": {
+      "size": [
+        945,
+        2400
+      ],
+      "meanLum": 215.9,
+      "varLum": 1013,
+      "bands": [
+        193,
+        227,
+        203,
+        218,
+        238
+      ]
+    },
+    "home-dark.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 111.3,
+      "varLum": 5316,
+      "bands": [
+        153,
+        81,
+        165,
+        95,
+        62
+      ]
+    },
+    "home-light.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 216.8,
+      "varLum": 983,
+      "bands": [
+        194,
+        229,
+        204,
+        219,
+        239
+      ]
+    },
+    "plans-dark.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 112.2,
+      "varLum": 882,
+      "bands": [
+        106,
+        118,
+        134,
+        122,
+        80
+      ]
+    },
+    "us-dark.png": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 65.7,
+      "varLum": 846,
+      "bands": [
+        53,
+        56,
+        70,
+        86,
+        64
+      ]
+    }
+  }
+}

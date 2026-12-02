@@ -1,0 +1,338 @@
+{
+  "pages": {
+    "home": {
+      "light": {
+        "before": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 216.9,
+          "varLum": 982.3,
+          "bands": [
+            193.9,
+            228.9,
+            203.7,
+            218.9,
+            239.1
+          ]
+        },
+        "after": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 217.7,
+          "varLum": 902.1,
+          "bands": [
+            197.9,
+            228.5,
+            202.4,
+            221.9,
+            237.7
+          ]
+        }
+      },
+      "dark": {
+        "before": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 111.2,
+          "varLum": 5319.3,
+          "bands": [
+            153.0,
+            80.8,
+            165.1,
+            95.4,
+            61.9
+          ]
+        },
+        "after": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 44.9,
+          "varLum": 428.2,
+          "bands": [
+            40.4,
+            44.7,
+            58.1,
+            45.2,
+            36.3
+          ]
+        }
+      }
+    },
+    "calendar": {
+      "light": {
+        "before": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 201.2,
+          "varLum": 6513.0,
+          "bands": [
+            159.3,
+            247.2,
+            233.4,
+            132.4,
+            233.6
+          ]
+        },
+        "after": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 195.3,
+          "varLum": 6489.2,
+          "bands": [
+            149.1,
+            232.5,
+            220.7,
+            140.0,
+            234.2
+          ]
+        }
+      },
+      "dark": {
+        "before": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 39.0,
+          "varLum": 509.6,
+          "bands": [
+            50.0,
+            28.2,
+            31.1,
+            48.7,
+            36.8
+          ]
+        },
+        "after": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 36.2,
+          "varLum": 441.2,
+          "bands": [
+            41.1,
+            29.4,
+            31.8,
+            42.8,
+            36.1
+          ]
+        }
+      }
+    },
+    "plans": {
+      "light": {
+        "before": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 229.4,
+          "varLum": 1164.2,
+          "bands": [
+            199.9,
+            228.0,
+            241.7,
+            238.7,
+            238.4
+          ]
+        },
+        "after": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 224.8,
+          "varLum": 603.5,
+          "bands": [
+            209.7,
+            229.6,
+            222.4,
+            225.5,
+            236.8
+          ]
+        }
+      },
+      "dark": {
+        "before": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 112.2,
+          "varLum": 881.7,
+          "bands": [
+            106.5,
+            118.5,
+            134.3,
+            122.4,
+            79.6
+          ]
+        },
+        "after": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 48.2,
+          "varLum": 350.7,
+          "bands": [
+            55.0,
+            49.7,
+            57.6,
+            43.7,
+            35.1
+          ]
+        }
+      }
+    },
+    "us": {
+      "light": {
+        "before": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 208.2,
+          "varLum": 2518.8,
+          "bands": [
+            147.8,
+            183.1,
+            226.8,
+            241.7,
+            241.6
+          ]
+        },
+        "after": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 162.8,
+          "varLum": 3626.6,
+          "bands": [
+            133.3,
+            154.2,
+            179.7,
+            159.5,
+            187.3
+          ]
+        }
+      },
+      "dark": {
+        "before": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 65.6,
+          "varLum": 846.3,
+          "bands": [
+            52.6,
+            55.4,
+            69.7,
+            86.4,
+            64.0
+          ]
+        },
+        "after": {
+          "size": [
+            1080,
+            2400
+          ],
+          "meanLum": 34.4,
+          "varLum": 398.4,
+          "bands": [
+            39.8,
+            36.2,
+            34.3,
+            31.9,
+            29.8
+          ]
+        }
+      }
+    }
+  },
+  "motion": {
+    "home": {
+      "frames": 24,
+      "fps": 4,
+      "seconds": 6,
+      "video": "docs/ambient-background-3/videos/home-motion.mp4",
+      "videoBytes": 181675,
+      "meanChangedPixelsPct": 0.223,
+      "maxChangedPixelsPct": 0.517,
+      "nonzeroTransitions": 23
+    },
+    "calendar": {
+      "frames": 24,
+      "fps": 4,
+      "seconds": 6,
+      "video": "docs/ambient-background-3/videos/calendar-motion.mp4",
+      "videoBytes": 192144,
+      "meanChangedPixelsPct": 0.028,
+      "maxChangedPixelsPct": 0.042,
+      "nonzeroTransitions": 23
+    },
+    "plans": {
+      "frames": 24,
+      "fps": 4,
+      "seconds": 6,
+      "video": "docs/ambient-background-3/videos/plans-motion.mp4",
+      "videoBytes": 221827,
+      "meanChangedPixelsPct": 1.154,
+      "maxChangedPixelsPct": 1.344,
+      "nonzeroTransitions": 23
+    },
+    "us": {
+      "frames": 24,
+      "fps": 4,
+      "seconds": 6,
+      "video": "docs/ambient-background-3/videos/us-motion.mp4",
+      "videoBytes": 167280,
+      "meanChangedPixelsPct": 0.018,
+      "maxChangedPixelsPct": 0.149,
+      "nonzeroTransitions": 16
+    }
+  },
+  "motionOff": {
+    "home": {
+      "identicalBytes": true,
+      "changedPixelsPct": 0.0,
+      "screenshot": "docs/ambient-background-3/screenshots/home-motion-off.png"
+    },
+    "calendar": {
+      "identicalBytes": true,
+      "changedPixelsPct": 0.0,
+      "screenshot": "docs/ambient-background-3/screenshots/calendar-motion-off.png"
+    },
+    "plans": {
+      "identicalBytes": true,
+      "changedPixelsPct": 0.0,
+      "screenshot": "docs/ambient-background-3/screenshots/plans-motion-off.png"
+    },
+    "us": {
+      "identicalBytes": true,
+      "changedPixelsPct": 0.0,
+      "screenshot": "docs/ambient-background-3/screenshots/us-motion-off.png"
+    }
+  },
+  "compare": {
+    "home": "docs/ambient-background-3/screenshots/compare/home-light.png",
+    "calendar": "docs/ambient-background-3/screenshots/compare/calendar-light.png",
+    "plans": "docs/ambient-background-3/screenshots/compare/plans-light.png",
+    "us": "docs/ambient-background-3/screenshots/compare/us-light.png"
+  }
+}

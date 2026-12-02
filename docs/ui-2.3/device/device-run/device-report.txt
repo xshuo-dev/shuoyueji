@@ -1,0 +1,19 @@
+date      : 2026-12-01 12:34:20
+device    : emulator-5556	device
+emulator  : True
+apk       : NOT-SHIPPABLE-between-us-20261201-122935-release.apk
+geometry    : 1080x2400 tabY=2256
+tab.home : captured
+tab.calendar : captured
+tab.plans : captured
+tab.us : captured
+motion      : ANIMATING (4/4 distinct frames)
+frame-probe : no samples (rebuild with --dart-define=UI23_FRAME_PROBE=true)
+cold-start  : Status: ok | LaunchState: COLD | TotalTime: 855 | WaitTime: 866
+memory      : Native Heap    38782    38668        0        0    42812    68296    62086     1457 | Java Heap:     1852                          38596 | Native Heap:    38668                          42812 | Graphics:        0                              0 | TOTAL PSS:   106145            TOTAL RSS:   229312      TOTAL SWAP (KB):        0
+a11y.home  : nodes=38 labelled=20
+a11y.calendar  : nodes=85 labelled=64
+a11y.plans  : nodes=42 labelled=30
+a11y.us  : nodes=28 labelled=17
+
+result      : PASS (device run captured) - review the screenshots and frame-probe windows above.

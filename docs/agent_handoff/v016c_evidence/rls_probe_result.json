@@ -1,0 +1,26 @@
+﻿{
+  "member_select": {
+    "status": 200,
+    "count": 4
+  },
+  "outsider_select": {
+    "status": 200,
+    "count": 0
+  },
+  "outsider_reorder": {
+    "status": 403,
+    "body": "{\"code\":\"42501\",\"details\":null,\"hint\":null,\"message\":\"not an active couple member\"}"
+  },
+  "outsider_add": {
+    "status": 403,
+    "body": "{\"code\":\"42501\",\"details\":null,\"hint\":null,\"message\":\"not an active couple member\"}"
+  },
+  "member_storage": {
+    "status": 200,
+    "bytes": 50260
+  },
+  "outsider_storage": {
+    "status": 400,
+    "body": "{\"statusCode\":\"404\",\"error\":\"not_found\",\"message\":\"Object not found\",\"code\":\"NoSuchKey\"}"
+  }
+}

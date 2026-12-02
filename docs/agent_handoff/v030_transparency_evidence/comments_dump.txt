@@ -1,0 +1,6 @@
+      id='content' cls=FrameLayout bounds=(0, 0, 1080, 2400)
+                    desc='关闭' cls=Button bounds=(477, 1830, 603, 1956)
+                    desc='评论 · 一起去看海' cls=View bounds=(53, 1967, 384, 2027)
+                    desc='还没有评论，说点什么吧' cls=View bounds=(53, 2096, 425, 2145)
+                    desc='发送' cls=Button bounds=(847, 2223, 1028, 2354)
+                desc='纱罩' cls=View bounds=(0, 0, 1080, 1830)

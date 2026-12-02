@@ -1,0 +1,30 @@
+{
+  "phase": "delivered",
+  "checks": [
+    {
+      "check": "letter: delivered letter is visible to the partner",
+      "ok": true,
+      "detail": "rows=1"
+    },
+    {
+      "check": "letter: delivered list exposes the body",
+      "ok": true,
+      "detail": "items=1"
+    },
+    {
+      "check": "letter: partner opens after delivery and opened_at is stamped",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "letter: delivered letter can no longer be edited",
+      "ok": true,
+      "detail": "status=400"
+    },
+    {
+      "check": "letter: summary reflects the opened letter",
+      "ok": true,
+      "detail": "summary={'opened': 1, 'sealed_mine': 0, 'ready_incoming': 0, 'sealed_incoming': 0}"
+    }
+  ]
+}

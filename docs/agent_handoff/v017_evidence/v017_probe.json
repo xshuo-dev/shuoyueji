@@ -1,0 +1,145 @@
+{
+  "space": "22b49682-c480-4ce5-95b6-d9ea77d9f128",
+  "checks": [
+    {
+      "check": "miss: partner can send",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "miss: same client_request_id is idempotent",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "miss: second send within 60s is rate limited",
+      "ok": true,
+      "detail": "status=400 body={'code': 'P0001', 'details': None, 'hint': None, 'message': 'miss_rate_limited'}"
+    },
+    {
+      "check": "miss: recipient marks unseen rows seen",
+      "ok": true,
+      "detail": "status=200 seen=1"
+    },
+    {
+      "check": "miss: marking twice is a no-op",
+      "ok": true,
+      "detail": "seen=0"
+    },
+    {
+      "check": "miss: outsider cannot send",
+      "ok": true,
+      "detail": "status=403"
+    },
+    {
+      "check": "miss: outsider cannot read",
+      "ok": true,
+      "detail": "status=200 rows=[]"
+    },
+    {
+      "check": "miss: partner can read own space",
+      "ok": true,
+      "detail": "rows=1"
+    },
+    {
+      "check": "mood: shared mood saved",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "mood: partner reads shared mood",
+      "ok": true,
+      "detail": "rows=1"
+    },
+    {
+      "check": "mood: private mood hidden from partner",
+      "ok": true,
+      "detail": "rows=[]"
+    },
+    {
+      "check": "mood: author still reads own private mood",
+      "ok": true,
+      "detail": "rows=1"
+    },
+    {
+      "check": "mood: outsider cannot write",
+      "ok": true,
+      "detail": "status=403"
+    },
+    {
+      "check": "mood: withdraw removes own row",
+      "ok": true,
+      "detail": "status=200 remaining=[]"
+    },
+    {
+      "check": "qa: question assigned before answers",
+      "ok": true,
+      "detail": "status=200 unlocked=False"
+    },
+    {
+      "check": "qa: alice submits",
+      "ok": true,
+      "detail": "status=200 body={'unlocked': False, 'question_date': '2026-10-24', 'answered_count': 1}"
+    },
+    {
+      "check": "qa: partner answer stays locked after one submission",
+      "ok": true,
+      "detail": "unlocked=False"
+    },
+    {
+      "check": "qa: direct table read exposes only own answer",
+      "ok": true,
+      "detail": "rows=[]"
+    },
+    {
+      "check": "qa: bob submits and unlock flips",
+      "ok": true,
+      "detail": "status=200 body={'unlocked': True, 'question_date': '2026-10-24', 'answered_count': 2}"
+    },
+    {
+      "check": "qa: both answers visible once unlocked",
+      "ok": true,
+      "detail": "partner_answer=Bob 的回答"
+    },
+    {
+      "check": "qa: unlocked answers readable by both",
+      "ok": true,
+      "detail": "rows=2"
+    },
+    {
+      "check": "qa: editing after unlock is rejected",
+      "ok": true,
+      "detail": "status=400 body={'code': 'P0001', 'details': None, 'hint': None, 'message': 'answers_already_unlocked'}"
+    },
+    {
+      "check": "qa: outsider cannot read the daily question",
+      "ok": true,
+      "detail": "status=403"
+    },
+    {
+      "check": "qa: history returns a json array",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "today: withdrawn mood leaves an empty summary",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "today: summary assembles shared moods and question",
+      "ok": true,
+      "detail": "status=200 partner_mood={'id': '52c221a7-a025-415e-a71c-d9e712254d74', 'note': None, 'mood_key': 'happy', 'mood_date': '2026-10-24', 'created_at': '2026-10-24T06:58:22.907336+00:00', 'updated_at': '2026-10-24T06:58:22.907336+00:00', 'visibility': 'shared', 'couple_space_id': '22b49682-c480-4ce5-95b6-d9ea77d9f128', 'author_profile_id': 'd06d7115-4720-4788-ba7a-df6b3c388c13'}"
+    },
+    {
+      "check": "today: private partner mood stays hidden",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "today: outsider blocked",
+      "ok": true,
+      "detail": "status=403"
+    }
+  ]
+}

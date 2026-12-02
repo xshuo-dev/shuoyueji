@@ -1,0 +1,18 @@
+{
+  "home": {
+    "changed_px_gt12": 5665,
+    "max_diff": 440
+  },
+  "calendar": {
+    "changed_px_gt12": 803,
+    "max_diff": 440
+  },
+  "notes": {
+    "changed_px_gt12": 3801,
+    "max_diff": 440
+  },
+  "us": {
+    "changed_px_gt12": 198,
+    "max_diff": 34
+  }
+}

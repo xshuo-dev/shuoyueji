@@ -1,0 +1,28 @@
+{
+  "schema_version": "v0.3.0",
+  "checksum_sha256": "0b1955ade2d239761c89d359ab960e099384f6c96d027c109a70810703c97946",
+  "checksum_length": 64,
+  "generated_at": "2026-10-24T07:47:51.247972Z",
+  "payload_keys": [
+    "anniversaries",
+    "bucket_items",
+    "calendar_events",
+    "couple_space_id",
+    "cover_photos",
+    "generated_at",
+    "notes",
+    "schema_version",
+    "time_letters",
+    "timeline"
+  ],
+  "counts": {
+    "notes": 0,
+    "timeline": 8,
+    "bucket_items": 1,
+    "cover_photos": 5,
+    "time_letters": 1,
+    "anniversaries": 2,
+    "calendar_events": 0
+  },
+  "sealed_letters_have_no_body": true
+}

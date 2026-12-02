@@ -1,0 +1,110 @@
+{
+  "phase": "sealed",
+  "checks": [
+    {
+      "check": "letter: author can create a future letter",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "letter: sealed letter is invisible to the partner via RLS",
+      "ok": true,
+      "detail": "rows=[]"
+    },
+    {
+      "check": "letter: partner list hides the sealed letter",
+      "ok": true,
+      "detail": "list=[]"
+    },
+    {
+      "check": "letter: partner cannot open before delivery",
+      "ok": true,
+      "detail": "status=400 body={'code': 'P0001', 'details': None, 'hint': None, 'message': 'letter_still_sealed'}"
+    },
+    {
+      "check": "letter: summary shows a sealed incoming count",
+      "ok": true,
+      "detail": "summary={'opened': 0, 'sealed_mine': 0, 'ready_incoming': 0, 'sealed_incoming': 1}"
+    },
+    {
+      "check": "letter: author sees own sealed letter with body",
+      "ok": true,
+      "detail": "mine=1"
+    },
+    {
+      "check": "letter: author edits before delivery",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "letter: stale revision is rejected",
+      "ok": true,
+      "detail": "status=400"
+    },
+    {
+      "check": "letter: partner cannot edit",
+      "ok": true,
+      "detail": "status=403"
+    },
+    {
+      "check": "letter: outsider cannot open",
+      "ok": true,
+      "detail": "status=403"
+    },
+    {
+      "check": "bucket: create",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "bucket: partner reads the shared list",
+      "ok": true,
+      "detail": "rows=1"
+    },
+    {
+      "check": "bucket: stale edit is a conflict",
+      "ok": true,
+      "detail": "status=400"
+    },
+    {
+      "check": "bucket: partner completes with current revision",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "bucket: completion photo can be attached",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "bucket: progress counts totals and completions",
+      "ok": true,
+      "detail": "progress={'total': 1, 'completed': 1}"
+    },
+    {
+      "check": "bucket: outsider cannot create",
+      "ok": true,
+      "detail": "status=403"
+    },
+    {
+      "check": "timeline: aggregates the couple's real records",
+      "ok": true,
+      "detail": "status=200 kinds=['anniversary', 'photo', 'wish_completed']"
+    },
+    {
+      "check": "timeline: completed bucket item appears",
+      "ok": true,
+      "detail": "kinds=['anniversary', 'photo', 'wish_completed']"
+    },
+    {
+      "check": "timeline: year/month filter is exact",
+      "ok": true,
+      "detail": "rows=8"
+    },
+    {
+      "check": "timeline: outsider blocked",
+      "ok": true,
+      "detail": "status=403"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# UI 2.3 frame-probe samples (2026-11-27)
+# Device: AVD ui23_release_verify (android-35 google_apis x86_64, pixel_6,
+#         4096 MB, renderer "Android Emulator OpenGL ES Translator").
+# Build: flutter build apk --profile --dart-define=UI23_FRAME_PROBE=true
+#        (profile = AOT, same code path as release; only debuggable flag set)
+# Source: adb logcat, captured by tool/ui23_frame_probe_capture.ps1.
+# build_ms / raster_ms are FrameTiming percentiles per ~3 s window.
+# The emulator renders through a software GL translator, so raster numbers
+# describe the host GPU path, not a phone GPU. See
+# RELEASE_ACCEPTANCE_SUPPLEMENT.md section 4.
+
+11-27 12:44:15.386 10987 10987 I flutter : [Perf] main_start=0ms
+11-27 12:44:15.388 10987 10987 I flutter : [frame-probe] installed (flush=3s, label=app)
+11-27 12:44:16.583 10987 10987 I flutter : [Perf] bootstrap_done=1196ms
+11-27 12:44:16.687 10987 10987 I flutter : [Perf] home_shell_mounted=1300ms
+11-27 12:44:17.357 10987 10987 I flutter : [Perf] home.first_frame=1971ms
+11-27 12:44:18.396 10987 10987 I flutter : [frame-probe] app frames=25 build_ms p50=14.8 p90=37.8 p99=652.4 max=652.4 raster_ms p50=14.9 p90=41.6 p99=149.7 max=149.7 over_budget_build=10(40.0%) over_budget_raster=11
+11-27 12:44:21.396 10987 10987 I flutter : [frame-probe] app frames=148 build_ms p50=0.5 p90=1.0 p99=4.2 max=4.7 raster_ms p50=14.1 p90=26.4 p99=37.7 max=45.1 over_budget_build=0(0.0%) over_budget_raster=53
+11-27 12:44:24.403 10987 10987 I flutter : [frame-probe] app frames=146 build_ms p50=0.5 p90=1.0 p99=5.7 max=6.3 raster_ms p50=13.9 p90=26.3 p99=32.3 max=37.2 over_budget_build=0(0.0%) over_budget_raster=46
+11-27 12:44:27.403 10987 10987 I flutter : [frame-probe] app frames=161 build_ms p50=0.4 p90=0.8 p99=1.6 max=7.6 raster_ms p50=14.9 p90=27.4 p99=32.0 max=36.8 over_budget_build=0(0.0%) over_budget_raster=62
+11-27 12:44:30.396 10987 10987 I flutter : [frame-probe] app frames=153 build_ms p50=0.4 p90=0.7 p99=1.4 max=2.3 raster_ms p50=14.8 p90=28.2 p99=34.4 max=38.8 over_budget_build=0(0.0%) over_budget_raster=58
+11-27 12:44:33.395 10987 10987 I flutter : [frame-probe] app frames=155 build_ms p50=0.4 p90=0.7 p99=1.2 max=7.6 raster_ms p50=15.3 p90=28.5 p99=33.6 max=39.1 over_budget_build=0(0.0%) over_budget_raster=59
+11-27 12:44:36.393 10987 10987 I flutter : [frame-probe] app frames=158 build_ms p50=0.4 p90=0.7 p99=2.2 max=12.5 raster_ms p50=14.9 p90=23.3 p99=31.6 max=32.2 over_budget_build=0(0.0%) over_budget_raster=47
+11-27 12:44:39.390 10987 10987 I flutter : [frame-probe] app frames=157 build_ms p50=0.4 p90=0.7 p99=1.4 max=3.4 raster_ms p50=15.2 p90=27.2 p99=34.3 max=38.0 over_budget_build=0(0.0%) over_budget_raster=61
+11-27 12:44:39.564 10987 10987 I flutter : [Perf] tab.select.1=24178ms
+11-27 12:44:42.398 10987 10987 I flutter : [frame-probe] app frames=151 build_ms p50=0.6 p90=0.9 p99=5.9 max=14.2 raster_ms p50=15.5 p90=24.2 p99=34.8 max=89.8 over_budget_build=0(0.0%) over_budget_raster=56
+11-27 12:44:43.659 10987 10987 I flutter : [Perf] tab.select.2=28272ms
+11-27 12:44:45.396 10987 10987 I flutter : [frame-probe] app frames=150 build_ms p50=0.5 p90=0.8 p99=6.3 max=11.6 raster_ms p50=14.4 p90=25.1 p99=41.9 max=56.0 over_budget_build=0(0.0%) over_budget_raster=49
+11-27 12:44:47.730 10987 10987 I flutter : [Perf] tab.select.3=32343ms
+11-27 12:44:48.392 10987 10987 I flutter : [frame-probe] app frames=146 build_ms p50=0.5 p90=0.9 p99=10.0 max=26.2 raster_ms p50=14.5 p90=23.6 p99=47.4 max=66.1 over_budget_build=1(0.7%) over_budget_raster=51
+11-27 12:44:51.405 10987 10987 I flutter : [frame-probe] app frames=161 build_ms p50=0.4 p90=0.8 p99=7.0 max=13.5 raster_ms p50=14.8 p90=24.0 p99=31.3 max=34.8 over_budget_build=0(0.0%) over_budget_raster=55
+11-27 12:44:51.811 10987 10987 I flutter : [Perf] tab.select.0=36424ms
+11-27 12:44:54.393 10987 10987 I flutter : [frame-probe] app frames=152 build_ms p50=0.5 p90=1.0 p99=2.5 max=15.6 raster_ms p50=15.4 p90=26.9 p99=33.3 max=38.8 over_budget_build=0(0.0%) over_budget_raster=62
+11-27 12:44:57.408 10987 10987 I flutter : [frame-probe] app frames=148 build_ms p50=0.5 p90=0.8 p99=1.2 max=2.0 raster_ms p50=13.7 p90=24.5 p99=31.1 max=32.4 over_budget_build=0(0.0%) over_budget_raster=46

@@ -1,0 +1,125 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+.codex-*/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Android/Kotlin local build state
+/android/.kotlin/
+**/local.properties
+
+# Signing keys
+key.properties
+**/*.keystore
+**/*.jks
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+supabase\config.toml
+
+.agent
+.temp/
+temp.txt
+
+.claude
+.codegraph
+.mcp.json
+
+.vscode
+
+# Local Supabase runtime state and secrets
+supabase/.temp/
+
+# QA evidence, build deliverables and local probes
+artifacts/
+dist/
+release-delivery/
+libapp_probe.so
+# Encrypted private backups and any plaintext export scratch (v0.6.3)
+*.syjbackup
+*.syjbackup.part
+exports/
+backups/
+.export-sample*/
+
+# Local restore/QA database dumps
+*.dump
+*.sql.gz
+qa-artifacts/
+
+# Harness lock files left by tool invocations
+.dsh-ops-update-*.lock
+
+# Local agent backup directories (not product source)
+.agent-backup/
+
+# One-off agent/patch scratch output (not product source)
+.backup/
+.code-security/
+.cursor/
+ShuoYueJi_A1_Codex_Kit/
+delivery/
+design-reference/
+releases/
+reports/
+_patch_*.py
+whale-pet-*.patch
+tools/patch_strings_*.py
+tool/ui2*.py
+tool/ui2*.ps1
+
+# Local Android build output (leaf dir, not the tracked gradle config)
+android/build/
+
+# Flutter golden-test failure dumps and raw capture scratch
+test/failures/
+tool/_seg.txt
+tool/ui23_shots/
+
+# Raw screenshot capture output (published copies live in docs/ui-2.3/screenshots)
+test/ui23_screenshots/

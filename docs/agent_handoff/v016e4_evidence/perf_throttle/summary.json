@@ -1,0 +1,26 @@
+{
+  "home": {
+    "frames": 85,
+    "mean_ms": 46.3,
+    "p95_ms": 99.98,
+    "over_budget_pct": 22.8
+  },
+  "calendar": {
+    "frames": 112,
+    "mean_ms": 46.24,
+    "p95_ms": 99.98,
+    "over_budget_pct": 19.2
+  },
+  "notes": {
+    "frames": 127,
+    "mean_ms": 40.12,
+    "p95_ms": 67.04,
+    "over_budget_pct": 16.1
+  },
+  "us": {
+    "frames": 127,
+    "mean_ms": 41.93,
+    "p95_ms": 93.58,
+    "over_budget_pct": 16.1
+  }
+}

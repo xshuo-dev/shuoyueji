@@ -1,0 +1,5 @@
+﻿I/flutter (26537): E4_PERF home samples=178 total_p50=40.1 total_p95=74.9 build_p95=7.5 raster_p95=42.1 over_33ms=78.7%
+I/flutter (26537): E4_PERF calendar samples=181 total_p50=28.1 total_p95=54.9 build_p95=4.5 raster_p95=35.0 over_33ms=33.7%
+I/flutter (26537): E4_PERF notes samples=180 total_p50=34.8 total_p95=56.8 build_p95=6.3 raster_p95=36.0 over_33ms=52.8%
+I/flutter (26537): E4_PERF us samples=179 total_p50=36.3 total_p95=70.5 build_p95=7.4 raster_p95=41.4 over_33ms=60.3%
+I/flutter (26537): E4_PERF total_samples=718

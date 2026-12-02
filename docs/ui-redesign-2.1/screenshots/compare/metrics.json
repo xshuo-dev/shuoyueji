@@ -1,0 +1,82 @@
+{
+  "01-home": {
+    "before": {
+      "size": [
+        720,
+        1280
+      ],
+      "meanLum": 211.8,
+      "varLum": 1213,
+      "uniqueColors": 405
+    },
+    "after": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 213.1,
+      "varLum": 1169,
+      "uniqueColors": 437
+    }
+  },
+  "02-calendar": {
+    "before": {
+      "size": [
+        720,
+        1280
+      ],
+      "meanLum": 139.9,
+      "varLum": 6948,
+      "uniqueColors": 244
+    },
+    "after": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 127.5,
+      "varLum": 9012,
+      "uniqueColors": 193
+    }
+  },
+  "03-plans": {
+    "before": {
+      "size": [
+        720,
+        1280
+      ],
+      "meanLum": 227.4,
+      "varLum": 1428,
+      "uniqueColors": 387
+    },
+    "after": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 229.2,
+      "varLum": 1170,
+      "uniqueColors": 379
+    }
+  },
+  "04-us": {
+    "before": {
+      "size": [
+        720,
+        1280
+      ],
+      "meanLum": 188.5,
+      "varLum": 4044,
+      "uniqueColors": 419
+    },
+    "after": {
+      "size": [
+        1080,
+        2400
+      ],
+      "meanLum": 196.1,
+      "varLum": 4250,
+      "uniqueColors": 413
+    }
+  }
+}

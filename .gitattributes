@@ -1,0 +1,3 @@
+# Handoff patches must keep their exact diff bytes: a unified-diff context
+# line for an empty source line is a single space, which is not sloppy prose.
+docs/agent_handoff/patches/*.patch -whitespace

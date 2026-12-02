@@ -1,0 +1,30 @@
+{
+  "home": {
+    "frames": 118,
+    "fps": 23.0,
+    "mean_ms": 43.84,
+    "p95_ms": 68.42,
+    "over_33ms_pct": 75.2
+  },
+  "calendar": {
+    "frames": 124,
+    "fps": 23.6,
+    "mean_ms": 42.79,
+    "p95_ms": 65.33,
+    "over_33ms_pct": 69.1
+  },
+  "notes": {
+    "frames": 125,
+    "fps": 23.2,
+    "mean_ms": 43.42,
+    "p95_ms": 69.39,
+    "over_33ms_pct": 80.6
+  },
+  "us": {
+    "frames": 119,
+    "fps": 22.3,
+    "mean_ms": 45.21,
+    "p95_ms": 77.35,
+    "over_33ms_pct": 77.1
+  }
+}

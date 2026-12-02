@@ -1,0 +1,74 @@
+{
+  "checks": [
+    {
+      "check": "report: returns 2026",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "check": "report: photo count matches direct rows",
+      "ok": true,
+      "detail": "report=5 direct=5"
+    },
+    {
+      "check": "report: completed wish count matches direct rows",
+      "ok": true,
+      "detail": "report=1 direct=1"
+    },
+    {
+      "check": "report: months are a real 1-12 map",
+      "ok": true,
+      "detail": "months={'10': 6}"
+    },
+    {
+      "check": "report: impossible year is rejected",
+      "ok": true,
+      "detail": "status=400"
+    },
+    {
+      "check": "festivals: fixed couple days are present",
+      "ok": true,
+      "detail": "count=7"
+    },
+    {
+      "check": "festivals: sorted with non-negative days_until",
+      "ok": true,
+      "detail": "dates=['2026-12-24', '2026-12-25', '2027-02-14', '2027-05-20']"
+    },
+    {
+      "check": "festivals: profile birthday is included when set",
+      "ok": true,
+      "detail": "sources=['anniversary', 'birthday', 'festival']"
+    },
+    {
+      "check": "export: bundle has a 64-char sha256 checksum",
+      "ok": true,
+      "detail": "status=200 checksum=f42a4ccea8ef…"
+    },
+    {
+      "check": "export: bundle carries the real record groups",
+      "ok": true,
+      "detail": "keys=['anniversaries', 'bucket_items', 'calendar_events', 'couple_space_id', 'cover_photos', 'generated_at', 'notes', 'schema_version', 'time_letters', 'timeline']"
+    },
+    {
+      "check": "export: sealed letter keeps metadata but no body",
+      "ok": true,
+      "detail": "letter={'id': 'adcf4107-d099-4bd9-acb8-a997ef322491', 'body': None, 'title': None, 'sealed': True, 'opened_at': None, 'deliver_at': '2027-06-01T00:00:00+00:00', 'author_profile_id': '7b763d84-9200-48dd-b57d-01f0216855ce', 'recipient_profile_id': 'd06d7115-4720-4788-ba7a-df6b3c388c13'}"
+    },
+    {
+      "check": "report: outsider blocked",
+      "ok": true,
+      "detail": "status=403"
+    },
+    {
+      "check": "festivals: outsider blocked",
+      "ok": true,
+      "detail": "status=403"
+    },
+    {
+      "check": "export: outsider blocked",
+      "ok": true,
+      "detail": "status=403"
+    }
+  ]
+}

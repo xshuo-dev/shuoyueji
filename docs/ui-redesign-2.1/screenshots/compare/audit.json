@@ -1,0 +1,66 @@
+{
+  "01-home": {
+    "size": [
+      1080,
+      2400
+    ],
+    "content_top_px": 51,
+    "content_bottom_px": 2399,
+    "nav_band_px": [
+      2374,
+      2400
+    ],
+    "nav_height_px": 26,
+    "nav_height_dp": 9.9,
+    "nav_color": "#FFFCFA",
+    "masthead_contrast_approx": 2.13
+  },
+  "02-calendar": {
+    "size": [
+      1080,
+      2400
+    ],
+    "content_top_px": 51,
+    "content_bottom_px": 2399,
+    "nav_band_px": [
+      2374,
+      2400
+    ],
+    "nav_height_px": 26,
+    "nav_height_dp": 9.9,
+    "nav_color": "#FFFCFA",
+    "masthead_contrast_approx": 11.06
+  },
+  "03-plans": {
+    "size": [
+      1080,
+      2400
+    ],
+    "content_top_px": 0,
+    "content_bottom_px": 2399,
+    "nav_band_px": [
+      2374,
+      2400
+    ],
+    "nav_height_px": 26,
+    "nav_height_dp": 9.9,
+    "nav_color": "#FFFCFA",
+    "masthead_contrast_approx": 5.71
+  },
+  "04-us": {
+    "size": [
+      1080,
+      2400
+    ],
+    "content_top_px": 0,
+    "content_bottom_px": 2399,
+    "nav_band_px": [
+      2374,
+      2400
+    ],
+    "nav_height_px": 26,
+    "nav_height_dp": 9.9,
+    "nav_color": "#FFFCFA",
+    "masthead_contrast_approx": 5.89
+  }
+}

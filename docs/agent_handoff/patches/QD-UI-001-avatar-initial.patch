@@ -1,0 +1,71 @@
+diff --git a/lib/features/home/home_screen.dart b/lib/features/home/home_screen.dart
+index 3929203..b8a857d 100644
+--- a/lib/features/home/home_screen.dart
++++ b/lib/features/home/home_screen.dart
+@@ -8,6 +8,7 @@ import '../../app/app_controller.dart';
+ import '../../app/app_strings.dart';
+ import '../../app/app_theme.dart';
+ import '../../data/note_image_storage.dart';
++import '../../shared/utils/display_name.dart';
+ import '../../shared/widgets/page_visual_language.dart';
+ import 'cover_photo_picker.dart';
+ 
+@@ -748,9 +749,7 @@ class _HomeHeader extends StatelessWidget {
+   }
+ 
+   static String _initialOf(String? name, String fallback) {
+-    final trimmed = name?.trim();
+-    if (trimmed == null || trimmed.isEmpty) return fallback;
+-    return trimmed.characters.first;
++    return displayInitial(name, fallback: fallback);
+   }
+ }
+ 
+diff --git a/lib/features/timeline/timeline_screen.dart b/lib/features/timeline/timeline_screen.dart
+index a34fccd..d7eb769 100644
+--- a/lib/features/timeline/timeline_screen.dart
++++ b/lib/features/timeline/timeline_screen.dart
+@@ -8,6 +8,7 @@ import 'package:uuid/uuid.dart';
+ import '../../app/app_controller.dart';
+ import '../../app/app_strings.dart';
+ import '../../app/app_theme.dart';
++import '../../shared/utils/display_name.dart';
+ import '../../data/models/note_record.dart';
+ import '../../data/models/plan_record.dart';
+ import '../../data/note_image_storage.dart';
+@@ -592,10 +593,11 @@ class PlansNotesScreenState extends State<PlansNotesScreen> {
+                             text: note.body,
+                             imagePaths: note.imagePaths,
+                           ),
+-                          onEdit: canManageNote(
+-                            selfProfileId: controller.selfProfileId,
+-                            authorProfileId: note.authorProfileId,
+-                          )
++                          onEdit:
++                              canManageNote(
++                                selfProfileId: controller.selfProfileId,
++                                authorProfileId: note.authorProfileId,
++                              )
+                               ? () => _showEditNoteDialog(note)
+                               : null,
+                         ),
+@@ -1036,7 +1038,7 @@ class _NoteCard extends StatelessWidget {
+     final theme = Theme.of(context);
+     final colorScheme = theme.colorScheme;
+     final isDark = theme.brightness == Brightness.dark;
+-    final initial = note.author.isEmpty ? '·' : note.author.characters.first;
++    final initial = displayInitial(note.author, fallback: '·');
+ 
+     return Container(
+       padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
+@@ -1107,9 +1109,7 @@ class _NoteCard extends StatelessWidget {
+                 const SizedBox(width: 2),
+                 _EntryActionsButton(
+                   isDark: isDark,
+-                  entries: [
+-                    _EntryAction(label: '编辑', onSelected: onEdit!),
+-                  ],
++                  entries: [_EntryAction(label: '编辑', onSelected: onEdit!)],
+                 ),
+               ],
+             ],
