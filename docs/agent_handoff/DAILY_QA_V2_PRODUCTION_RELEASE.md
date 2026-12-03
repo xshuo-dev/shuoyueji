@@ -276,7 +276,7 @@
 
 **PARTIAL —— 未执行**。原因：无设备连接（`adb devices -l` 输出仅有表头）。
 
-- `adb` 实测：`C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe` 存在且可执行（`Android Debug Bridge version 1.0.41`，`Version 37.0.1-15733141`，adbd 守护进程已启动，端口 5037）。
+- `adb` 实测：`C:\Users\<username>\AppData\Local\Android\Sdk\platform-tools\adb.exe` 存在且可执行（`Android Debug Bridge version 1.0.41`，`Version 37.0.1-15733141`，adbd 守护进程已启动，端口 5037）。
 - 未安装任何 APK、未卸载、未清除应用数据。
 - 待执行（设备连接并授权后）：覆盖安装 → 登录与情侣绑定 → 首页 → 每日问答 → 双人解锁 → 评论与回复 → Realtime → 断网重连 → 后台恢复 → 历史分页 → 月历浏览 → 图片与随记回归 → 北京跨日。
 - 已就绪验收入口（本轮新增）：`F:\Between-Us-QA-V2-Work\release\device_acceptance.ps1 -Serial <序列号>` —— 强制序列号必须在 `adb devices` 在线列表内（否则 `ABORT ... exit=2`，已实测），仅用 `adb install -r`（保留数据），**无 uninstall / pm clear 分支**；自动采集机型/API/安装前后 versionName+versionCode/logcat 崩溃行/截图写入 `release\device-evidence\<serial>-<stamp>\`，并打印 12 项人工清单。

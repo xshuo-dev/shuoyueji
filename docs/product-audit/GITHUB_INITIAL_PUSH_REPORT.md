@@ -150,7 +150,7 @@ git branch --set-upstream-to=github/ui23/premium-redesign
 `git config credential.helper` 指向：
 
 ```
-!"C:/Users/24866/.workbuddy/binaries/PortableGit/versions/1.2.0/mingw64/bin/git-credential-manager.exe"
+!"C:/Users/<username>/.workbuddy/binaries/PortableGit/versions/1.2.0/mingw64/bin/git-credential-manager.exe"
 ```
 
 该文件**不存在**（`Test-Path` → False），导致 `ls-remote` 每次都打印 `No such file or directory` 的噪音。

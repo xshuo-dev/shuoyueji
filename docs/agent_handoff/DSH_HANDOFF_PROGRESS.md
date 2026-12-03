@@ -15,7 +15,7 @@
 | 未提交改动 | 开工前有 4 个未跟踪目录/文件：`ShuoYueJi_A1_Codex_Kit/`、`assets/icons/app_icon_couple_v2.png`、`docs/design_kit/`、`docs/agent_handoff/v016c_evidence/`。**未执行 reset / clean / 覆盖**，它们保持原样（本轮只新增 `tools/` 并补充证据文件） |
 | 最近提交链 | `e0b2571` → `15c5a7e` V016-C → `38fa958` V016-B 证据 → `0a4b279` v0.1.6 交付 |
 | Flutter | `D:\flutter\flutter\bin\flutter.bat`，Flutter 3.47.3 / Dart 3.13.3 |
-| ADB | 不在 PATH；`C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe` |
+| ADB | 不在 PATH；`C:\Users\<username>\AppData\Local\Android\Sdk\platform-tools\adb.exe` |
 | 模拟器 | `emulator-5554`（XiaoA）、`emulator-5556`（XiaoB）均在线，`sdk_gphone64_x86_64`、SDK 35、`ranchu` |
 | 已装 App | 两台均为 `com.peakvision.between_us` 0.1.6（versionCode 4006、debug 签名），首次安装 2026-10-23，**未卸载、未清数据** |
 | 本机 Supabase | Docker 栈在跑（db/rest/auth/realtime/storage/kong/studio/inbucket/analytics），`http://127.0.0.1:54321` 返回 200；`vector` 容器处于 restarting，不影响本轮 |

@@ -40,7 +40,7 @@
 - Storage：`note-images` bucket 仍 `public=false`，对象数 1，4 条策略未变。
 
 **REST 功能实测**（`rest_verify_20261023.txt`）：
-- 用两个真实冒烟账号（他 `2486651964@qq.com` / 她 `3372648178@qq.com`）在真实情侣空间 `e1ac9a2c…` 上跑：
+- 用两个真实冒烟账号（他 `account-e@example.com` / 她 `account-f@example.com`）在真实情侣空间 `e1ac9a2c…` 上跑：
   1. `POST /rest/v1/plans` → **201**，测试行 `P9-CLOUD-DELETE-TEST` 建好（id `6f227896-711f-4b08-a145-3bb59e966faf`）。
   2. **决定性一步**：`PATCH /rest/v1/plans?id=eq.…` 盖 `deleted_at` → **200 并返回表示后的行**。迁移前这条语句必然 `42501` 整条回滚。返回体里 `title` 已是 `[redacted]`、`body` 已 `null`，说明触发器在同一条语句内就销毁了内容。
   3. 对方（她）用 `authenticated` 读同一行 → **200，墓碑可见且已脱敏**：`{"title":"[redacted]","body":null,"deleted_at":"2026-10-23T06:43:29+00:00"}`。这正是 Realtime 能投递删除事件的前提。
@@ -107,7 +107,7 @@
 - 两台模拟器（`emulator-5554` / `emulator-5556`）卸载旧 debug 签名包 → 安装新 release 签名包 → **成功**。
 - 启动 MainActivity → **成功**（`am start -n com.peakvision.between_us/.MainActivity`）。
 
-**待完成**：手动登录两个账号（他 `2486651964@qq.com` / 她 `3372648178@qq.com`，密码 `SmokePass!2026e/f`），在一端创建并删除一条计划/随记，另一端零操作观察是否实时消失。REST 层已证明墓碑对对方可读（Stage 2 验证实录 `rest_verify_20261023.txt`），App 内实测留给用户手动完成。
+**待完成**：手动登录两个账号（他 `account-e@example.com` / 她 `account-f@example.com`，密码 `<REDACTED-PASSWORD>`），在一端创建并删除一条计划/随记，另一端零操作观察是否实时消失。REST 层已证明墓碑对对方可读（Stage 2 验证实录 `rest_verify_20261023.txt`），App 内实测留给用户手动完成。
 
 ### Stage 3-D：Release 正式签名（已完成）
 

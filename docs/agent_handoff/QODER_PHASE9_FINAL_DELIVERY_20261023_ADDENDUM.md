@@ -63,8 +63,8 @@ buildTypes {
 |------|-----|------|--------|--------|------|
 | `bu.smoke.d@betweenus.app` | 37cb52c3... | XiaoD | 2 | 0 | 冒烟测试 |
 | `bu.smoke.c@betweenus.app` | 24708d65... | XiaoC | 2 | 0 | 冒烟测试 |
-| `3372648178@qq.com` | 98873341... | 占子悦 | 3 | 1 | 真实用户 |
-| `2486651964@qq.com` | 30c52677... | 徐烁 | 2 | 3 | 真实用户 |
+| `account-f@example.com` | 98873341... | 账号F | 3 | 1 | 真实用户 |
+| `account-e@example.com` | 30c52677... | 账号E | 2 | 3 | 真实用户 |
 
 **凭证泄露风险评估**：
 - ✅ **密码未泄露**：所有账号的 `encrypted_password` 长度正常（60 字符），从未在报告、日志或代码中明文出现
@@ -235,7 +235,7 @@ buildTypes {
 
 ### 建议改进
 
-- ⚠️ 未来报告中脱敏处理真实用户邮箱（用 `user1@example.com` 代替 `2486651964@qq.com`）
+- ⚠️ 未来报告中脱敏处理真实用户邮箱（用 `user1@example.com` 代替 `account-e@example.com`）
 - ⚠️ 定期轮换冒烟测试账号密码（虽然风险低）
 - ⚠️ 备份 keystore 到多个安全位置（丢失 keystore = 无法更新 APK）
 

@@ -71,7 +71,7 @@ auth.email.template.magic_link.content       默认链接模板  →  supabase/t
 
 ### 需要你定的一件事
 
-`delete-account` 一旦部署，注销入口在云端就是**真的会删账号**。我建议部署后**只用一个我自己新建的测试账号**验证（不碰 `2486651964@qq.com` / `3372648178@qq.com`），并在报告里说明那个测试账号被注销了。
+`delete-account` 一旦部署，注销入口在云端就是**真的会删账号**。我建议部署后**只用一个我自己新建的测试账号**验证（不碰 `account-e@example.com` / `account-f@example.com`），并在报告里说明那个测试账号被注销了。
 
 ---
 

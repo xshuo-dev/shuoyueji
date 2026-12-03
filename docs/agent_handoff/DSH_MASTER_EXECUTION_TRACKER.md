@@ -405,7 +405,7 @@
 
 | 检查项 | 实测 | 状态 |
 |---|---|---|
-| Supabase CLI | `C:\Users\24866\AppData\Local\supabase-cli\bin\supabase.exe` v2.121.0 存在 | PASS |
+| Supabase CLI | `C:\Users\<username>\AppData\Local\supabase-cli\bin\supabase.exe` v2.121.0 存在 | PASS |
 | `SUPABASE_ACCESS_TOKEN` | 未设置；`~/.supabase` 仅 `cli-latest`、`telemetry.json` | BLOCKED |
 | 生产 REST 可达性 | `https://jkkwbguoslsndjepcrlw.supabase.co/rest/v1/` 直连返回 **HTTP 401**（1.68s，无 VPN）；经本机 socks5 `127.0.0.1:10808` 亦 401（1.05s）——端点可达，但缺生产客户端 key | BLOCKED（缺凭据） |
 | 生产迁移历史 / 表 / RLS / Storage / Realtime | 无 access token、无生产 publishable key、无数据库密码，无法只读查询 | BLOCKED |

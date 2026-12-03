@@ -17,7 +17,7 @@
 | `git worktree list` | `F:/Between-Us` @ `b72548c` [master]；`F:/Between-Us-OpenCode` @ `b545b93` [agent/opencode] |
 | OpenCode 独立 clone | `F:/Between-Us-Desktop`，分支 `agent/opencode`，基线含 `b72548c`，其上有 **1 个新提交 `b690678` feat: add shared journal state view**，且 remote `qoder → F:\Between-Us` 已配置 |
 | Flutter | `D:\flutter\flutter`（3.47.3 / Dart 3.13.3） |
-| ADB | 不在 Git-Bash PATH，使用 `C:/Users/24866/AppData/Local/Android/Sdk/platform-tools/adb.exe` |
+| ADB | 不在 Git-Bash PATH，使用 `C:/Users/<username>/AppData/Local/Android/Sdk/platform-tools/adb.exe` |
 | 模拟器 | `emulator-5554`，1080×2400 @420dpi（=411dp）；360dp 用 `wm size 1080x1920` + `wm density 480` 临时切换后必还原 |
 | 本地后端 | Docker Supabase 栈，Kong 在 `127.0.0.1:54321`；模拟器经 `10.0.2.2:54321`，`adb reverse tcp:54321 tcp:54321` 生效 |
 | `docs/agent_handoff/` | 本轮之前不存在，已由 Qoder 创建 |

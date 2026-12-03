@@ -131,6 +131,73 @@ These are explicitly outside the focused MVP until the core loop proves useful:
 - Conflict cooldown
 - Personal preference notes
 
+## Project Structure
+
+```text
+lib/
+  app/          app shell, routing, theme, localization, Supabase config
+  data/         repositories, models, local outbox and sync
+  features/     home, calendar, plans & notes, we, auth, onboarding
+  shared/       shared widgets, scene art, design tokens
+supabase/
+  migrations/   PostgreSQL schema, RLS policies and RPC functions
+  functions/    Edge Functions (account deletion, recovery email OTP)
+test/           widget, unit and golden tests
+tool/           local build and device-acceptance scripts
+docs/           architecture, guides, UI acceptance evidence
+assets/         fonts and icon artwork
+```
+
+## Local Setup
+
+Prerequisites: Flutter SDK (Dart `^3.12.0`) and, for a real backend, a Supabase
+project.
+
+```powershell
+flutter pub get
+flutter test
+```
+
+Debug builds fall back to the local Supabase stack (`http://10.0.2.2:54321`), so
+`flutter run` works on an emulator without extra flags.
+
+Release builds refuse to start without an explicit backend. Both values must be
+supplied at compile time:
+
+```powershell
+flutter build apk --release `
+  --dart-define=SUPABASE_URL=https://<project-ref>.supabase.co `
+  --dart-define=SUPABASE_ANON_KEY=<publishable-or-anon-key>
+```
+
+`lib/app/supabase_config.dart` enforces this through `assertReleaseReady()`.
+Only the client-side publishable/anon key belongs in a build; the
+`service_role` key must never be shipped or committed.
+
+The database schema lives in `supabase/migrations/` and is applied with the
+Supabase CLI (`supabase db push` for a linked project, or
+`supabase start` / `supabase db reset` for the local Docker stack).
+
+## Known Limitations
+
+- Android is the only target with real device acceptance. iOS has not been
+  packaged or signed.
+- Phone OTP covers the UI, state flow, mainland-China phone validation, `+86`
+  normalization and the Supabase Auth call boundary only. Real SMS delivery
+  needs a Supabase SMS Provider or a Send SMS Hook before private beta.
+- Supabase Storage is wired but the app is still an early alpha; multi-device
+  behavior has been verified on emulators, not on a broad device matrix.
+- The project is an early-stage MVP. No compatibility or data-migration
+  guarantee is offered between pre-1.0 versions.
+
+## Contributing
+
+This is currently a single-maintainer project, so there is no formal external
+contribution process. Issues and pull requests are reviewed on a best-effort
+basis. Before proposing a change, read
+[docs/guides/WORKFLOW.md](docs/guides/WORKFLOW.md) and keep the shared
+foundation rules in `docs/architecture/` intact.
+
 ## Working Docs
 
 - [docs/architecture/ROADMAP.md](docs/architecture/ROADMAP.md): phase plan and delivery checkpoints

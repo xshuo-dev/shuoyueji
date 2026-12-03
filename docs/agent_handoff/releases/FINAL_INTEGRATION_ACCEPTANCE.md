@@ -42,14 +42,14 @@
 
 ## 四、双真机验收清单（待执行，当前 NOT TESTED）
 
-前置：`C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe`（不在 PATH）。
+前置：`C:\Users\<username>\AppData\Local\Android\Sdk\platform-tools\adb.exe`（不在 PATH）。
 
 ```powershell
 # 0) 确认设备已授权连接
-& "C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe" devices -l
+& "C:\Users\<username>\AppData\Local\Android\Sdk\platform-tools\adb.exe" devices -l
 
 # 1) 覆盖安装（保留数据，不做 uninstall / pm clear）
-& "C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe" -s <SERIAL> install -r `
+& "C:\Users\<username>\AppData\Local\Android\Sdk\platform-tools\adb.exe" -s <SERIAL> install -r `
   "F:\Between-Us\dist\releases\0.6.0\ShuoYueJi-v0.6.0+6600-arm64-release.apk"
 
 # 2) 或者用既有验收入口（自带序列号校验、只做 install -r、采集截图与日志）

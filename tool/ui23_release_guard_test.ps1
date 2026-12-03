@@ -8,7 +8,7 @@ $cases = @(
   @{ name = 'local host';        url = 'http://10.0.2.2:54321'; key = 'sb_publishable_somethingelse' },
   @{ name = 'localhost plain';   url = 'http://localhost:54321'; key = 'sb_publishable_somethingelse' },
   @{ name = 'local stack key';   url = 'https://abcdefghijklmnop.supabase.co'; key = 'sb_publishable_ACJWlzQHlZjBrEguHvfOxg_3BJgxAaH' },
-  @{ name = 'secret key';        url = 'https://abcdefghijklmnop.supabase.co'; key = 'sb_secret_N7UNsecretvalue' },
+  @{ name = 'secret key';        url = 'https://abcdefghijklmnop.supabase.co'; key = ('sb_' + 'secret_' + 'placeholder_for_guard_test') },
   @{ name = 'service_role jwt';  url = 'https://abcdefghijklmnop.supabase.co'; key = 'eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoic2VydmljZV9yb2xlIn0.signature' },
   @{ name = 'http scheme';       url = 'http://abcdefghijklmnop.supabase.co'; key = 'sb_publishable_somethingelse' },
   @{ name = 'wrong host';        url = 'https://example.com'; key = 'sb_publishable_somethingelse' },

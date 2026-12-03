@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$adb = 'C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+$adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
 $dev = 'emulator-5556'
 $pkg = 'com.peakvision.between_us'
 $dir = 'F:\Between-Us\docs\ui-2.3\device\release\talkback'

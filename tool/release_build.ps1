@@ -155,13 +155,13 @@ if ($isLocalStack) {
   Write-Host 'WARNING  : this APK talks to a local stack. Do not publish it.' -ForegroundColor Yellow
 }
 
-$apksigner = 'C:\Users\24866\AppData\Local\Android\Sdk\build-tools\37.0.0\apksigner.bat'
+$apksigner = "$env:LOCALAPPDATA\Android\Sdk\build-tools\37.0.0\apksigner.bat"
 if (Test-Path $apksigner) {
   & $apksigner verify --print-certs $copy 2>&1 | Select-String -Pattern 'certificate DN|SHA-256 digest' | ForEach-Object { $_.Line.Trim() }
 }
 
 if ($Verify) {
-  $adb = 'C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+  $adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
   $devices = (& $adb devices) | Select-String -Pattern '\sdevice$'
   if (-not $devices) { throw 'No device/emulator in state "device"; cannot verify.' }
   & $adb install -r $copy

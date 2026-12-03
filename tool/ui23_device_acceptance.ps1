@@ -27,7 +27,7 @@
 param(
   [string]$Out = 'docs/ui-2.3/device/device-run',
   [string]$Serial = '',
-  [string]$AdbPath = 'C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe',
+  [string]$AdbPath = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe",
   [switch]$SkipTalkBack
 )
 

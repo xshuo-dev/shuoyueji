@@ -108,6 +108,65 @@ flutter run
 - 冲突冷静页
 - 个人偏好笔记
 
+## 项目结构
+
+```text
+lib/
+  app/          应用外壳、路由、主题、多语言、Supabase 配置
+  data/         仓储层、数据模型、本地 outbox 与同步
+  features/     首页、日历、计划笔记、我们、登录、引导
+  shared/       共享组件、场景美术、设计变量
+supabase/
+  migrations/   PostgreSQL schema、RLS 策略与 RPC 函数
+  functions/    Edge Functions（注销账号、找回邮箱验证码）
+test/           widget / 单元 / golden 测试
+tool/           本地构建与真机验收脚本
+docs/           架构、指南、UI 验收证据
+assets/         字体与图标素材
+```
+
+## 环境配置
+
+前置要求：Flutter SDK（Dart `^3.12.0`）；如需连接真实后端，还需要一个 Supabase 项目。
+
+```powershell
+flutter pub get
+flutter test
+```
+
+Debug 构建会回退到本地 Supabase 栈（`http://10.0.2.2:54321`），因此在模拟器上直接 `flutter run` 即可，无需额外参数。
+
+Release 构建在缺少显式后端配置时会拒绝启动，两个值必须在编译期传入：
+
+```powershell
+flutter build apk --release `
+  --dart-define=SUPABASE_URL=https://<project-ref>.supabase.co `
+  --dart-define=SUPABASE_ANON_KEY=<publishable-or-anon-key>
+```
+
+该约束由 `lib/app/supabase_config.dart` 中的 `assertReleaseReady()` 强制执行。
+构建产物中只应出现客户端可公开的 publishable / anon key；`service_role` 密钥
+不得打包进客户端，也不得提交到仓库。
+
+数据库结构位于 `supabase/migrations/`，通过 Supabase CLI 应用（已关联项目用
+`supabase db push`；本地 Docker 栈用 `supabase start` / `supabase db reset`）。
+
+## 已知限制
+
+- 目前只有 Android 完成了真机验收，iOS 尚未打包与签名。
+- 手机号验证码仅覆盖前端入口、状态流、11 位大陆手机号校验、`+86` 归一化和
+  Supabase Auth 调用边界；真实短信送达需要私测前配置 Supabase SMS Provider
+  或 Send SMS Hook。
+- Supabase Storage 已接入，但项目仍处于早期 alpha，多设备行为在模拟器上验证过，
+  未覆盖广泛机型矩阵。
+- 项目为早期 MVP，1.0 之前不承诺版本间兼容或数据迁移。
+
+## 贡献说明
+
+当前为单人维护项目，暂无正式的外部贡献流程。Issue 与 Pull Request 会尽力处理。
+提交改动前请先阅读 [docs/guides/WORKFLOW.md](docs/guides/WORKFLOW.md)，并保持
+`docs/architecture/` 中共享基础规则的一致性。
+
 ## 工作文档
 
 - [docs/architecture/ROADMAP.md](docs/architecture/ROADMAP.md)：阶段规划与交付检查点

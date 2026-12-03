@@ -176,7 +176,7 @@
 
 | 用途 | 入口 |
 | --- | --- |
-| 本地 Supabase 栈（Auth/PostgREST/Realtime/Storage） | `http://127.0.0.1:54321`（DB `127.0.0.1:54322`），CLI 在 `C:\Users\24866\AppData\Local\supabase-cli\bin\supabase.exe` |
+| 本地 Supabase 栈（Auth/PostgREST/Realtime/Storage） | `http://127.0.0.1:54321`（DB `127.0.0.1:54322`），CLI 在 `C:\Users\<username>\AppData\Local\supabase-cli\bin\supabase.exe` |
 | 纯 Postgres 双库（无 v032 / 有 v032） | 容器 `qa-v2-test`，库 `qa_nov032` / `qa_with032`（含 `qa_test` schema 作为身份判据） |
 | 双端同步脚本 | `F:\Between-Us-QA-V2-Work\release\dual_sync.mjs` |
 | 导出/恢复校验 | `tools/restore_verify.mjs --verify/--apply`（`--allow-db` 仅允许上述两库） |

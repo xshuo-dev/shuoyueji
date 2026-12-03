@@ -103,21 +103,25 @@ qa-artifacts/
 .code-security/
 .cursor/
 ShuoYueJi_A1_Codex_Kit/
-delivery/
-design-reference/
-releases/
-reports/
+/delivery/
+/design-reference/
+/releases/
+/reports/
 _patch_*.py
 whale-pet-*.patch
 tools/patch_strings_*.py
 tool/ui2*.py
-tool/ui2*.ps1
+# Device-acceptance and doc-generation scripts are tracked project tooling.
+!tool/ui23_*.ps1
 
 # Local Android build output (leaf dir, not the tracked gradle config)
 android/build/
 
 # Flutter golden-test failure dumps and raw capture scratch
-test/failures/
+# (the committed baselines below are intentional evidence, not scratch)
+# Ignore new dumps, but keep the committed baselines tracked.
+test/failures/*
+!test/failures/*.png
 tool/_seg.txt
 tool/ui23_shots/
 

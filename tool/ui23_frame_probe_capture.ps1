@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 Set-Location 'F:\Between-Us'
-$adb = 'C:\Users\24866\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+$adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
 $dev = 'emulator-5556'
 $pkg = 'com.peakvision.between_us'
 $out = 'docs\ui-2.3\device\release\frame-probe-samples.txt'

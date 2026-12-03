@@ -174,7 +174,7 @@ Storage 读权限矩阵（4 身份 × 同一私有对象）、Storage 写隔离�
 1. **云端两个迁移未应用**（任务 #75）。两个迁移文件已在仓库：
    `supabase/migrations/20261023120000_show_plans_notes_tombstones.sql`、
    `20261023120100_destroy_deleted_entry_content.sql`。
-   **卡点是凭证**：`supabase` CLI（v2.121.0，`C:\Users\24866\AppData\Local\supabase-cli\bin\supabase.exe`）`projects list` 报 `Access token not provided`；环境无 `SUPABASE_ACCESS_TOKEN`，`~/.supabase` 只有 `cli-latest` 与 `telemetry.json`；仓库内检索 `pooler.supabase.com` 无命中。**只有你能提供其中一样**：`SUPABASE_ACCESS_TOKEN`，或 pooler 的数据库密码。
+   **卡点是凭证**：`supabase` CLI（v2.121.0，`C:\Users\<username>\AppData\Local\supabase-cli\bin\supabase.exe`）`projects list` 报 `Access token not provided`；环境无 `SUPABASE_ACCESS_TOKEN`，`~/.supabase` 只有 `cli-latest` 与 `telemetry.json`；仓库内检索 `pooler.supabase.com` 无命中。**只有你能提供其中一样**：`SUPABASE_ACCESS_TOKEN`，或 pooler 的数据库密码。
    在应用之前，按策略推断云端的删除功能不可用（依据：本机栈应用迁移前同一操作直接返回 `42501`，客户端会如实报错）。**这条推断未在云端实测**，见 §11.3。
 2. **云端注册验证码卡点**（任务 #20）：App 要求 6 位数字码，云端 GoTrue 确认邮件模板仍是 `{{ .ConfirmationURL }}` 链接形式；改模板要本人登录 dashboard 或 API token。同样需要你的凭证。
 3. **无正式发布签名**：包 B 是 Debug 签名的 release 构建，可个人安装，**不可作为上架/分发包**。要正式签名需 `android/key.properties` + keystore。

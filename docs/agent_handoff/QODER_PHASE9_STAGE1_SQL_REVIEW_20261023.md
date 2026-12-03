@@ -13,7 +13,7 @@ CLI：`npx.cmd --yes supabase@2.121.0`
 
 | 检查 | 命令 | 实测结果 |
 |---|---|---|
-| 登录身份 | `supabase whoami` | USER ID `93f07fe3-80cb-40ed-b3ec-c80b15b50594`，USERNAME `xushuo1229`，EMAIL `2486651964@qq.com` |
+| 登录身份 | `supabase whoami` | USER ID `<SUPABASE-USER-ID>`，USERNAME `xushuo1229`，EMAIL `account-e@example.com` |
 | 项目关联 | `db push --linked --dry-run` | `Connecting to remote database...` 成功，`Would push these migrations:` 正好列出待审的 3 个文件 |
 | 远程 SQL 通道 | `db query --linked -f <file>` | 连续 9 次查询全部返回，`Initialising login role...` 正常 |
 | 迁移台账 | `supabase_migrations.schema_migrations` | 30 个版本，最新 `20260612120000`，三个待推版本 `pending_three_present = 0` |
@@ -91,11 +91,11 @@ notes_update_active_couple_author  USING/WITH CHECK 同构，author_profile_id =
 
 | 表 | id 前缀 | 将被覆写掉的内容 | 图片引用 | 作者 |
 |---|---|---|---|---|
-| plans | `09d23ea0` | `PAIR-E-WROTE` / `visible to F?` | — | 徐烁 |
-| plans | `cae989c1` | `PAIR-F-WROTE` / `pushed to E live` | — | 占子悦 |
-| notes | `f338ceb6` | `E photo note 2 pics` | 2 个路径 | 徐烁 |
-| notes | `d5bca955` | `SECOND image note` | 2 个路径 | 徐烁 |
-| notes | `d0ecb277` | （空正文，只有图） | 1 个路径 | 徐烁 |
+| plans | `09d23ea0` | `PAIR-E-WROTE` / `visible to F?` | — | 账号E |
+| plans | `cae989c1` | `PAIR-F-WROTE` / `pushed to E live` | — | 账号F |
+| notes | `f338ceb6` | `E photo note 2 pics` | 2 个路径 | 账号E |
+| notes | `d5bca955` | `SECOND image note` | 2 个路径 | 账号E |
+| notes | `d0ecb277` | （空正文，只有图） | 1 个路径 | 账号E |
 
 **判断：这 5 行全部是 2026-10-21 跨账号冒烟测试留下的数据，不是你和饺子公主的真实文字。** 但它们位于真实情侣空间（`space_name` 为 NULL 那个空间），作者是两个真实账号，所以仍按「生产数据」对待并做了还原取证。SMOKE SPACE 的 4 条计划都是活行，不在命中范围内。
 
